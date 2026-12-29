@@ -1,5 +1,6 @@
 <div align="center">
 
+![Awoniakmi — A very techy engineer](banner.png)
 
 </div>
 
